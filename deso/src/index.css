@@ -1,0 +1,176 @@
+/* ===== Base Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Full-Page Centering ===== */
+body {
+  min-height: 100vh;
+  background: var(--wood-bg) center/cover fixed, linear-gradient(to bottom, #8B5A2B, #D2B48C);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: block; /* important: no grid, no place-items center */
+}
+
+/* ===== Form Container ===== */
+.auth-form {
+  background: var(--content-bg);
+  width: 100%;
+  max-width: 400px;
+  margin: 4rem auto; /* center manually */
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ===== Input Styling ===== */
+.auth-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 1.25rem;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.auth-form input:focus {
+  border-color: #646cff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+}
+
+/* ===== Birthday Field ===== */
+.auth-form label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.auth-form input[type="date"] {
+  padding: 13px 16px; /* Slightly less padding for visual balance */
+}
+
+/* ===== Button ===== */
+.auth-form button {
+  width: 100%;
+  padding: 14px;
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.auth-form button:hover {
+  background: #565bd3;
+}
+
+/* ===== Error Messages ===== */
+.error {
+  color: #ff4444;
+  font-size: 0.8rem;
+  margin: -0.5rem 0 1rem 0;
+  display: block;
+}
+
+/* ===== Login Link ===== */
+.login-redirect {
+  text-align: center;
+  margin-top: 1.75rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.login-redirect a {
+  color: #646cff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login-redirect a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Mobile Responsiveness ===== */
+@media (max-width: 480px) {
+  .auth-form {
+    padding: 1.75rem;
+    max-width: 95%; /* More breathing room on small screens */
+  }
+  
+  .auth-form input {
+    padding: 12px 14px;
+  }
+}
+/* Add this with your other styles */
+.auth-redirect {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.auth-redirect a {
+  color: #646cff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-redirect a:hover {
+  text-decoration: underline;
+}
+
+:root {
+  --wood-bg: url('./assets/wood.jpg');
+  --content-bg: rgba(255, 255, 255, 0.85);
+}
+
+body {
+  background: 
+    var(--wood-bg) center/cover fixed,
+    linear-gradient(to bottom, #8B5A2B, #D2B48C);
+  min-height: 100vh;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+.auth-form,
+.home-container,
+.feature-card {
+  background-color: var(--content-bg);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+body,
+.auth-form h2,
+.feature-card h3 {
+  color: #333;
+}
+
+/* Footer adjustment */
+.site-footer {
+  background-color: rgba(74, 49, 28, 0.9); /* Dark wood tone */
+}
+.server-error {
+  text-align: center;
+  color: #dc3545;
+  margin: 15px 0;
+  padding: 10px;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+}
+.success {
+  color: green;
+}
+.error {
+  color: red;
+}
