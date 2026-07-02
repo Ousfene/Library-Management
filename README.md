@@ -26,3 +26,32 @@ glassmorphism search bar styling
 | Styling | Custom CSS |
 
 ## Project Structure
+
+├── deso/                  # React frontend
+│   ├── src/
+│   │   ├── components/Auth/   # Login, Signup, Landing
+│   │   └── pages/             # Home, BookSearch dashboard
+│   └── vite.config.js
+└── library/               # PHP backend
+├── api/
+│   ├── auth/              # login.php, register.php
+│   └── books/             # search.php, borrow.php, request.php
+└── config/db.php          # Database connection
+
+## Database Tables
+
+- `users` — registered users with hashed passwords
+- `books` — catalog with availability status and borrower info
+- `book_requests` — purchase requests for unlisted books
+
+## Setup
+
+1. Install XAMPP and start Apache + MySQL
+2. Import the database schema into MySQL
+3. Place `library/` in your XAMPP `htdocs/` folder
+4. Install frontend dependencies:
+cd deso
+npm install
+npm run dev
+5. Frontend runs on `http://localhost:5173`, 
+backend on `http://localhost/library/`
